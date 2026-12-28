@@ -4,7 +4,7 @@ This directory contains only code that is safe to publish and accurately labeled
 
 ## Included
 
-- `Invoke-OllamaExposureAudit.ps1`: a portfolio-safe read-only reference implementation based on the documented purpose of the missing `Tyd_Tek_Ollama_Exposure_Audit.ps1`. It inventories local listeners, owning processes, firewall profiles/rules, and local IPv4 addresses. It does not scan externally or change configuration.
+- `Invoke-OllamaExposureAudit.ps1`: a portfolio-safe read-only reference implementation based on the documented purpose of the missing `Tyd_Tek_Ollama_Exposure_Audit.ps1`. It inventories local listeners, owning processes, the effective firewall profiles/rules, and local IPv4 and IPv6 addresses. It does not scan externally or change configuration, and it marks any section it could not collect as failed.
   - Provenance: reconstructed from the Notion description; **not the original recovered file**.
   - Verification: not executed in this workspace; treat output as unverified until run locally.
 

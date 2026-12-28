@@ -1,6 +1,6 @@
 # Tyd_Tek Cybersecurity Portfolio
 
-Evidence-backed cybersecurity research and detection-design portfolio for a TRM Labs Global Investigator (Triage) application.
+Evidence-backed cybersecurity research and detection-design portfolio.
 
 ## Evidence standard
 
